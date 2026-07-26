@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-node-encrypt"
+description = "Encrypt sensitive node parameters in ComfyUI workflows. PBKDF2 + AES-256-GCM, password never leaves your browser."
+version = "1.0.0"
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/lvqunx/ComfyUI-NodeEncrypt"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "Node Encrypt"
+Icon = ""
