@@ -9,6 +9,6 @@ dependencies = []
 Repository = "https://github.com/lvqunx/ComfyUI-NodeEncrypt"
 
 [tool.comfy]
-PublisherId = ""
+PublisherId = "lvquanx"
 DisplayName = "Node Encrypt"
 Icon = ""
